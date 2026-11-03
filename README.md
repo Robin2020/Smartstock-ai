@@ -102,7 +102,7 @@ smartstock-ai/
 │
 ├── .env                       # Environment variables (git-ignored)
 ├── .gitignore
-├── docker-compose.yml         # Full stack orchestration
+├── docker-compose.yaml         # Full stack orchestration
 ├── Dockerfile                 # API container
 ├── requirements.txt           # Python dependencies
 └── README.md
@@ -130,7 +130,7 @@ Make sure you have these installed:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/smartstock-ai.git
+git clone https://github.com/VinaySankar20/smartstock-ai.git
 cd smartstock-ai
 ```
 
